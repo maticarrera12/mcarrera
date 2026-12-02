@@ -12,18 +12,18 @@ export interface Project {
   year?: string; stack?: string; url?: string; repo?: string; status?: L; concept?: boolean; mobileOnly?: boolean;
 }
 
-export const ORDER: Slug[] = ['counterpoint', 'migala', 'oneprodex', 'lasalle', 'fuera', 'umbral', 'kiritaai', 'mimi', 'pausa', 'quetedebo'];
+export const ORDER: Slug[] = ['migala', 'counterpoint', 'oneprodex', 'lasalle', 'fuera', 'umbral', 'kiritaai', 'mimi', 'pausa', 'quetedebo'];
 /** Two-digit project count, derived so adding a project updates every "/ 04" label. */
 export const TOTAL = String(ORDER.length).padStart(2, '0');
 
 /** Projects featured on the landing; the rest only live in /work. */
-export const LANDING: Slug[] = ['counterpoint', 'oneprodex', 'migala', 'lasalle', 'fuera', 'kiritaai'];
+export const LANDING: Slug[] = ['migala', 'counterpoint', 'oneprodex', 'lasalle', 'fuera', 'kiritaai'];
 export const LANDING_TOTAL = String(LANDING.length).padStart(2, '0');
 
 export const PROJECTS: Record<Slug, Project> = {
   migala: {
     n: '01', name: 'Migala', nameA: 'Mi', nameB: 'gala',
-    year: '2026', stack: 'Next.js 16 · React 19 · Supabase', status: L('In development', 'En desarrollo'),
+    year: '2026', stack: 'Next.js 16 · React 19 · Supabase', url: 'https://migala.app', status: L('Live', 'Online'),
     cat: L('CRM — event venues', 'CRM — salones de eventos'),
     tagline: L('Every event, in one place.', 'Cada evento, en un solo lugar.'),
     statement: L('A CRM built around how event venues actually run.', 'Un CRM pensado para cómo funciona realmente un salón de eventos.'),
@@ -33,7 +33,7 @@ export const PROJECTS: Record<Slug, Project> = {
       { label: L('The challenge', 'El desafío'), body: L('Everything lived in a spreadsheet: events in one place, calendars kept apart, and stock tracked loosely. Staff had no easy way to confirm an event or see what was coming up.', 'Todo vivía en un Excel: los eventos por un lado, los calendarios separados y un control de stock flojo. El staff no tenía una forma cómoda de confirmar un evento ni de ver cuáles venían.') },
       { label: L('The approach', 'El enfoque'), body: L('One system for the whole operation: events, visits, staff, payments and stock in the same place, with a simple view for staff to confirm events and check the next ones.', 'Un solo sistema para toda la operación: eventos, visitas, staff, pagos y stock en el mismo lugar, con una vista simple para que el staff confirme eventos y revise los próximos.') },
       { label: L('The engineering', 'La ingeniería'), items: [L('Supabase as the backend: database and authentication on a single platform', 'Supabase como backend: base de datos y autenticación en una sola plataforma'), L('Sign-in handled by Supabase Auth', 'Acceso resuelto con Supabase Auth'), L('WhatsApp Business integration to notify staff about events, confirm attendance and remind visits', 'Integración con WhatsApp Business para avisar al staff de los eventos, confirmar asistencia y recordar visitas')], chips: ['Next.js 16', 'React 19', 'Supabase', 'Supabase Auth', 'WhatsApp Business'] },
-      { label: L('The outcome', 'El resultado'), body: L('Under construction. The system is in active development.', 'En construcción. El sistema está en desarrollo activo.') },
+      { label: L('The outcome', 'El resultado'), body: L('A live product at migala.app, sold as a monthly plan, with a companion npm package that sends a venue landing page’s enquiries straight into the system.', 'Un producto online en migala.app, vendido como plan mensual, con un paquete npm que manda las consultas de la landing del salón directo al sistema.'), stat: L('5,600+ automated tests', 'Más de 5.600 tests automatizados') },
     ],
   },
   oneprodex: {
