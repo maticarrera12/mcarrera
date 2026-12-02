@@ -28,37 +28,38 @@ const stackRow = 'mono-label text-[11px] flex gap-2.5 items-center flex-wrap';
     </div>
   </div>
 
-  <WorkFeature {t} {locale} p={{ n: '01', slug: 'counterpoint' as const, title: 'Counterpoint', id: 'work-counterpoint', ph: 'Counterpoint — homepage', tag: '01 / STUDIO', cat: t.p0cat, desc: t.p0desc }} />
-
-  <article data-reveal="0" class="bg-ink text-paper my-[clamp(48px,6vw,88px)] flex flex-wrap-reverse gap-[clamp(28px,4vw,56px)] p-[clamp(20px,3vw,40px)] relative">
+  <article data-reveal="0" class="bg-ink text-paper mt-[clamp(48px,6vw,88px)] flex flex-wrap-reverse gap-[clamp(28px,4vw,56px)] p-[clamp(20px,3vw,40px)] relative">
     <div class="stripes-acid absolute inset-x-0 top-0 h-2.5"></div>
     <div class="flex-[2.4_1_560px] min-w-0 mt-3">
-      <a href={projectHref(locale, 'oneprodex')} aria-label={`${t.viewProject} — OneProdex`} data-cursor={t.cursorView} data-clip data-delay="120" class="block work-img aspect-[16/10] bg-graphite relative">
-        <ImageSlot id="work-oneprodex" src={projectImage('oneprodex', 'cover')} placeholder="OneProdex — groups / ranking screen" alt="OneProdex" />
-        <span class:list={[tag, 'bg-cobalt text-paper']}>02 / LIVE</span>
+      <a href={projectHref(locale, 'migala')} aria-label={`${t.viewProject} — Migala`} data-cursor={t.cursorView} data-clip data-delay="120" class="block work-img aspect-[16/10] bg-graphite relative">
+        <ImageSlot id="work-migala" src={projectImage('migala', 'cover')} placeholder="Migala — interface screenshot or video" alt="Migala" />
+        <span class:list={[tag, 'bg-cobalt text-paper']}>01 / CRM</span>
       </a>
     </div>
     <div class="flex-[1_1_300px] min-w-0 flex flex-col justify-between gap-8 pt-5 pb-2">
       <div>
         <div class="flex justify-between items-start gap-4">
-          <div class="outline-num text-acid text-[clamp(90px,10vw,150px)] leading-[.8]">02</div>
+          <div class="outline-num text-acid text-[clamp(90px,10vw,150px)] leading-[.8]">01</div>
           <span class="mono-label bg-acid text-ink px-2.5 py-[7px] text-[11px] font-medium">{t.featured}</span>
         </div>
-        <h3 class="display text-[clamp(48px,5vw,76px)] leading-[.9] mt-7 mb-3.5">One<span class="text-acid">prodex</span></h3>
-        <div class="mono-label flex items-center gap-2.5"><span class="size-2.5 bg-cobalt block"></span>{t.p2cat}</div>
+        <h3 class="display text-[clamp(48px,5vw,76px)] leading-[.9] mt-7 mb-3.5">Mi<span class="text-acid">gala</span></h3>
+        <div class="mono-label flex items-center gap-2.5"><span class="size-2.5 bg-cobalt block"></span>{t.p1cat}</div>
       </div>
       <div class="flex flex-col gap-5">
-        <p class="m-0 text-lg leading-normal max-w-[40ch] text-soft text-pretty">{t.p2desc}</p>
-        <div class={stackRow}><span class="text-mute">{t.stackLabel}</span><span class="border border-paper/60 px-[9px] py-[5px]">{PROJECTS.oneprodex.stack}</span></div>
+        <p class="m-0 text-lg leading-normal max-w-[40ch] text-soft text-pretty">{t.p1desc}</p>
+        <div class={stackRow}><span class="text-mute">{t.stackLabel}</span><span class="border border-paper/60 px-[9px] py-[5px]">{PROJECTS.migala.stack}</span></div>
         <div class="flex flex-wrap gap-2.5">
           <a href="#case" class="mono-label flex gap-3 items-center px-[18px] py-3.5 bg-acid text-ink font-medium press hover:bg-paper">{t.readCase} ↓</a>
-          <a href={projectHref(locale, 'oneprodex')} class="mono-label flex gap-3 items-center px-[18px] py-3.5 border border-paper font-medium press hover:bg-paper hover:text-ink">{t.viewProject} ↗</a>
+          <a href={projectHref(locale, 'migala')} class="mono-label flex gap-3 items-center px-[18px] py-3.5 border border-paper font-medium press hover:bg-paper hover:text-ink">{t.viewProject} ↗</a>
         </div>
       </div>
     </div>
   </article>
 
-  <WorkFeature {t} {locale} p={{ n: '03', slug: 'migala' as const, title: 'Migala', id: 'work-migala', ph: 'Migala — interface screenshot or video', tag: '03 / CRM', cat: t.p1cat, desc: t.p1desc }} />
+
+  <WorkFeature {t} {locale} p={{ n: '02', slug: 'counterpoint' as const, title: 'Counterpoint', id: 'work-counterpoint', ph: 'Counterpoint — homepage', tag: '02 / STUDIO', cat: t.p0cat, desc: t.p0desc }} />
+
+  <WorkFeature {t} {locale} p={{ n: '03', slug: 'oneprodex' as const, title: 'OneProdex', id: 'work-oneprodex', ph: 'OneProdex — groups / ranking screen', tag: '03 / LIVE', cat: t.p2cat, desc: t.p2desc }} />
 
   <div class="flex flex-wrap gap-[clamp(32px,5vw,72px)] items-start relative">
     {[
